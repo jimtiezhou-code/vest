@@ -1,0 +1,19 @@
+# Compiler output
+out/
+cache/
+cache_forge/
+
+# Dependencies
+lib/
+
+# Environment
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
